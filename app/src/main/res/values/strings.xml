@@ -1,3 +1,15 @@
 <resources>
-    <string name="app_name">Lab5</string>
+    <string name="app_name">Flight Search</string>
+
+    <string name="search_hint">Введите IATA-код или название аэропорта</string>
+
+    <string name="from_label">ОТКУДА</string>
+    <string name="to_label">КУДА</string>
+
+    <string name="no_airports_found">Аэропорты не найдены</string>
+    <string name="no_flights_found">Рейсы не найдены</string>
+    <string name="start_typing">Начните вводить IATA-код или название</string>
+
+    <string name="favorite_button">Добавить в избранное</string>
+    <string name="remove_favorite">Удалить из избранного</string>
 </resources>
